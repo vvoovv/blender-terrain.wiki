@@ -4,7 +4,7 @@ The addon imports digital elevation model data from files in the SRTM format (_.
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_03.png)
 
 ## Installation
-Download the latest version of the addon [io_import_scene_srtm.py](https://raw.githubusercontent.com/vvoovv/blender-srtm/master/io_import_scene_srtm.py) and install it via the usual Blender way:
+[Download](https://github.com/vvoovv/blender-srtm/archive/master.zip) the latest version of the addon and install it via the usual Blender way (do not unpack the downloaded zip archive!):
 * _File → User Preferences... → Addons → Install from File..._
 * Find the file in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable an addon_
