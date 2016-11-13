@@ -1,5 +1,5 @@
 ## Introduction
-The addon imports digital elevation model data from files in the SRTM format (_.hgt_). Either new custom properties _latitude_ and _longitude_ are set for the active Blender scene or previous values of the custom properties _latitude_ and _longitude_ are kept. In either case the Blender scene is said to be [[georeferenced | Georeferenced-Blender-Scene]].
+The addon imports digital elevation model data from files in the SRTM format (_.hgt_).
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_03.png)
 
@@ -34,11 +34,11 @@ If you find the addon useful, please consider making a donation:
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_01.png)
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_02.png)
 
-If the active scene does not have custom properties _latitude_ and _longitude_ or if _Ignore existing georeferencing_ checkbox is checked, custom properties _latitude_ and _longitude_ are set for the active scene. They correspond to the center of the imported terrain area.
+If the active scene does not have custom properties _lat_ and _lon_ or if _Ignore existing georeferencing_ checkbox is checked, custom properties _lat_ and _lon_ are set for the active scene. They correspond to the center of the imported terrain area.
 
-If the active scene does have custom properties _latitude_ and _longitude_ and _Ignore existing georeferencing_ checkbox is unchecked, the custom properties _latitude_ and _longitude_ are used as the center for the import. In other words, the newly imported terrain area will be placed correctly with respect to previously imported terrain areas.
+If the active scene does have custom properties _lat_ and _lon_ and _Ignore existing georeferencing_ checkbox is unchecked, the custom properties _lat_ and _lon_ are used as the center for the import. In other words, the newly imported terrain area will be placed correctly with respect to previously imported terrain areas.
 
-If the active scene does have custom properties _latitude_ and _longitude_ and _Use selected objects as extent_ checkbox is checked, the bounding box of the selected Blender objects is calculated. The coordinates of the bounding box are converted from the Blender global coordinate system to the geographical coordinates. The resulting extent is used for the import. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
+If the active scene does have custom properties _lat_ and _lon_ and _Use selected objects as extent_ checkbox is checked, the bounding box of the selected Blender objects is calculated. The coordinates of the bounding box are converted from the Blender global coordinate system to the geographical coordinates. The resulting extent is used for the import. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 
 By default a quad is used as the mesh primitive for the imported terrain. Alternatively a triangle can be set as the mesh primitive in the _Mesh primitive type_ option.
 
