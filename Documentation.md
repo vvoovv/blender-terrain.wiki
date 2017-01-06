@@ -27,7 +27,7 @@ If you find the addon useful, please consider making a donation:
 * _File → Import → SRTM (.hgt)_
 * Find the directory with the _.hgt_ files in your file system
 * Set extent for your area of interest in the panel on the left.
-The extent is defined by minimum and maximum longitude and by minimum and maximum latitude. Use _Operator Presets_ to save import settings to load them later.
+The extent is defined by the minimum and maximum longitude and by the minimum and maximum latitude. Use _Operator Presets_ to save import settings to load them later.
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_01.png)
 
