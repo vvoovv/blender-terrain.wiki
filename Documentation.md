@@ -54,11 +54,6 @@ If the active scene does have custom properties _lat_ and _lon_ and _Ignore exis
 If the active scene does have custom properties _lat_ and _lon_ and _Use selected objects as extent_ checkbox is checked, the bounding box of the selected Blender objects is calculated. The coordinates of the bounding box are converted from the Blender global coordinate system to the geographical coordinates. The resulting extent is used for the import. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 
 
-If _Use manually set extent_ checkbox is checked, the manually set extent is used for the import. The coordinates of the extent are entered in the special panel as shown on the image above. A specific _.hgt_ file can be omitted for this option. If the specific file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
-
-
 ## Details
 The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
-
-SRTM data may contain occassional voids. Any void is replaced with zero by the addon.
 
