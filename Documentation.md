@@ -33,8 +33,8 @@ The extent is defined by the minimum and maximum longitude and by the minimum an
 
 You can use the main OpenStreetMap [website](https://www.openstreetmap.org/export) to find the coordinates for the extent. Zoom the map on to your area of interest. Press _Manually select a different area_ to select the area of interest interactively. Copy the coordinates of your area to the related fields in the Blender panel.
 
-* Press _Import SRTM_ button
-* The error messages appear if you don't have _.hgt_ files for your area of interest in the selected directory.
+* Press _Import SRTM_ button.  Note, that you don't need to select a specific _.hgt_ file. If the specific _.hgt_ file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
+* The error messages appear if you don't have some _.hgt_ files for your area of interest in the selected directory.
 The error messages contain URLs of missing _.hgt_ files you need to download. To copy a URL change the area type to _Info_, select a line with the URL by pressing the right mouse button and copy the text in the line to the clipboard. Download each terrain file listed in the error messages und unzip them.
 * Go to the first step above where you select the directory with _.hgt_ files and repeat the actions again.
 
@@ -51,5 +51,5 @@ If the active scene does have custom properties _lat_ and _lon_ and _Use selecte
 
 
 ## Details
-The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size distortion in the vicinity of the central meridian.
+The [transverse Mercator projection](http://en.wikipedia.org/wiki/Transverse_Mercator_projection) with the central meridian coming through the center of the imported area is used for the import. The projection choice is explained by the negligible size of distortion in the vicinity of the central meridian.
 
