@@ -36,7 +36,7 @@ You can use the main OpenStreetMap [website](https://www.openstreetmap.org/expor
 * Press _Import SRTM_ button
 * The error messages appear if you don't have _.hgt_ files for your area of interest in the selected directory.
 The error messages contain URLs of missing _.hgt_ files you need to download. To copy a URL change the area type to _Info_, select a line with the URL by pressing the right mouse button and copy the text in the line to the clipboard. Download each terrain file listed in the error messages und unzip them.
-* Go to the first step above where you select the directory with _.hgt_ files.
+* Go to the first step above where you select the directory with _.hgt_ files and repeat the actions again.
 
 * Enjoy the imported terrain
 
