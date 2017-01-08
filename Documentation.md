@@ -1,5 +1,5 @@
 ## Introduction
-The addon imports digital elevation model data from files in the SRTM format (_.hgt_). The open terrain dataset used by the addon provides global coverage. The data are prepared by [Mapzen](https://mapzen.com) company and hosted at [Amazon Web Services](https://aws.amazon.com). Sample spacing for individual data points is 1 arc-second (roughly 30 meter) in latitude and longitude. Further information about the terrain data can found [here](https://aws.amazon.com/public-datasets/terrain/).
+The addon imports digital elevation model (DEM) data from files in the SRTM format (_.hgt_). The open terrain data set used by the addon provides global coverage. The data are prepared by [Mapzen](https://mapzen.com) company and hosted at [Amazon Web Services](https://aws.amazon.com). Sample spacing for individual data points is 1 arc-second (roughly 30 meter) in latitude and longitude. Further information about the terrain data can found [here](https://aws.amazon.com/public-datasets/terrain/).
 
 Please note, that the data license requires attribution as described [here](https://mapzen.com/documentation/terrain-tiles/attribution/).
 
