@@ -3,10 +3,10 @@ The addon imports digital elevation model (DEM) data from files in the SRTM form
 
 Please note, that the data license requires attribution as described [here](https://mapzen.com/documentation/terrain-tiles/attribution/).
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_03.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-terrain/images/import_srtm_03.png)
 
 ## Installation
-[Download](https://github.com/vvoovv/blender-srtm/archive/master.zip) the latest version of the addon and install it via the usual Blender way (do not unpack the downloaded zip archive!):
+[Download](https://github.com/vvoovv/blender-terrain/archive/master.zip) the latest version of the addon and install it via the usual Blender way (do not unpack the downloaded zip archive!):
 * _File → User Preferences... → Addons → Install from File..._
 * Find the file in your file system and press _Install from File..._ button
 * Enable the addon by checking the _Enable an addon_
@@ -24,16 +24,16 @@ If you find the addon useful, please consider making a donation:
 
 
 ## Usage
-* _File → Import → SRTM (.hgt)_
+* _File → Import → Terrain (.hgt)_
 * Find the directory with the _.hgt_ files in your file system
 * Set extent for your area of interest in the panel on the left.
 The extent is defined by the minimum and maximum longitude and by the minimum and maximum latitude. Use _Operator Presets_ to save import settings to load them later.
 
-![](https://raw.githubusercontent.com/wiki/vvoovv/blender-srtm/images/import_srtm_01.png)
+![](https://raw.githubusercontent.com/wiki/vvoovv/blender-terrain/images/import_srtm_01.png)
 
 You can use the main OpenStreetMap [website](https://www.openstreetmap.org/export) to find the coordinates for the extent. Zoom the map on to your area of interest. Press _Manually select a different area_ to select the area of interest interactively. Copy the coordinates of your area to the related fields in the Blender panel.
 
-* Press _Import SRTM_ button.  Note, that you don't need to select a specific _.hgt_ file. If the specific _.hgt_ file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
+* Press _Import Terrain_ button.  Note, that you don't need to select a specific _.hgt_ file. If the specific _.hgt_ file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 * The error messages appear if you don't have some _.hgt_ files for your area of interest in the selected directory.
 The error messages contain URLs of missing _.hgt_ files you need to download. To copy a URL change the area type to _Info_, select a line with the URL by pressing the right mouse button and copy the text in the line to the clipboard. Download each terrain file listed in the error messages und unzip them.
 * Go to the first step above where you select the directory with _.hgt_ files and repeat the actions again.
