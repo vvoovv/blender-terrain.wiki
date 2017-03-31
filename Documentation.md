@@ -5,6 +5,9 @@ Please note, that the data license requires attribution as described [here](http
 
 ![](https://raw.githubusercontent.com/wiki/vvoovv/blender-terrain/images/import_srtm_03.png)
 
+## [blender-osm](https://gumroad.com/l/blender-osm)
+Take look at the addon [blender-osm](https://gumroad.com/l/blender-osm). It provides one click download and import of OpenStreetMap and terrain for Blender. Buildings from OpenStreetMap are placed on the terrain automatically.
+
 ## Installation
 [Download](https://github.com/vvoovv/blender-terrain/archive/master.zip) the latest version of the addon and install it via the usual Blender way (do not unpack the downloaded zip archive!):
 * _File → User Preferences... → Addons → Install from File..._
