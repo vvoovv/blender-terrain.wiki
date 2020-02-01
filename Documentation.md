@@ -39,6 +39,7 @@ You can use the main OpenStreetMap [website](https://www.openstreetmap.org/expor
 * Press _Import Terrain_ button.  Note, that you don't need to select a specific _.hgt_ file. If the specific _.hgt_ file is still specified, it will be ignored. Only the directory where all required _.hgt_ files are located must be specified.
 * Required terrain data will be downloaded automatically.
 * Enjoy the imported terrain. You may want to activate the top view and ortho mode to find the imported terrain mesh.
+* To use a custom map projection defined by a SRID (e.g. _EPSG:3857_) or by PROJ.4 parameters (e.g. _+proj=tmerc +a=6378137 +b=6378137 +lat_0=55.752 +lon_0=37.618 +k_0=1 +x_0=0 +y_0=0 +units=m_) install and activate the [bpyproj](https://github.com/JeremyBYU/bpyproj/releases/download/v1.0.3/bpyproj.zip) addon. Extra GUI fields will appear in the directory selection dialog. To return the default projection simply deactivate the _bpyproj_ addon. See the _bpyproj_ [documentation](https://github.com/JeremyBYU/bpyproj/blob/master/README.md) for additional details.
 
 
 ## Other import options
